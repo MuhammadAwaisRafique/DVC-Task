@@ -17,3 +17,71 @@
 2025-10-23 12:00:54,155 - INFO - Git Hash: ab716501d10cf4d0f3c20a03db5589ca0b71006f
 2025-10-23 12:00:54,155 - INFO - DVC Hash: 1b3a23cb43cb0bb189a07ec82d1d8f50
 2025-10-23 12:00:54,155 - INFO - ======================================================================
+2025-10-23 12:02:17,565 - INFO - ======================================================================
+2025-10-23 12:02:17,565 - INFO - STORING SECOND VERSION
+2025-10-23 12:02:17,565 - INFO - ======================================================================
+2025-10-23 12:02:17,568 - INFO - Version Control Logger initialized
+2025-10-23 12:02:17,570 - INFO - Storing version: version_2
+2025-10-23 12:02:17,571 - INFO - Running command: git rev-parse HEAD
+2025-10-23 12:02:17,571 - INFO - Description: Getting Git commit hash
+2025-10-23 12:02:17,766 - INFO - Output: d19298f6e271dcced70f65db6ca7ed2abba57654
+2025-10-23 12:02:17,766 - INFO - Git commit hash: d19298f6e271dcced70f65db6ca7ed2abba57654
+2025-10-23 12:02:17,889 - INFO - DVC hash (MD5): 3a6c2fcf38181110b75cf558393ab933
+2025-10-23 12:02:17,890 - INFO - Saved hashes to version_hashes.json
+2025-10-23 12:02:17,890 - INFO - Version 'version_2' stored successfully
+2025-10-23 12:02:17,891 - INFO -   Git hash: d19298f6e271dcced70f65db6ca7ed2abba57654
+2025-10-23 12:02:17,891 - INFO -   DVC hash: 3a6c2fcf38181110b75cf558393ab933
+2025-10-23 12:02:17,891 - INFO - ======================================================================
+2025-10-23 12:02:17,891 - INFO - Second version stored successfully!
+2025-10-23 12:02:17,892 - INFO - Git Hash: d19298f6e271dcced70f65db6ca7ed2abba57654
+2025-10-23 12:02:17,892 - INFO - DVC Hash: 3a6c2fcf38181110b75cf558393ab933
+2025-10-23 12:02:17,893 - INFO - ======================================================================
+2025-10-23 12:02:17,893 - INFO - ======================================================================
+2025-10-23 12:02:17,893 - INFO - ALL STORED VERSIONS
+2025-10-23 12:02:17,893 - INFO - ======================================================================
+2025-10-23 12:02:17,894 - INFO - 
+Version: version_1
+2025-10-23 12:02:17,896 - INFO -   Timestamp: 2025-10-23T12:00:54.145873
+2025-10-23 12:02:17,896 - INFO -   Git Hash: ab716501d10cf4d0f3c20a03db5589ca0b71006f
+2025-10-23 12:02:17,898 - INFO -   DVC Hash: 1b3a23cb43cb0bb189a07ec82d1d8f50
+2025-10-23 12:02:17,899 - INFO - 
+Version: version_2
+2025-10-23 12:02:17,899 - INFO -   Timestamp: 2025-10-23T12:02:17.889772
+2025-10-23 12:02:17,899 - INFO -   Git Hash: d19298f6e271dcced70f65db6ca7ed2abba57654
+2025-10-23 12:02:17,899 - INFO -   DVC Hash: 3a6c2fcf38181110b75cf558393ab933
+2025-10-23 12:02:17,900 - INFO - ======================================================================
+2025-10-23 12:02:45,284 - INFO - ======================================================================
+2025-10-23 12:02:45,284 - INFO - REVERTING TO FIRST VERSION
+2025-10-23 12:02:45,285 - INFO - ======================================================================
+2025-10-23 12:02:45,288 - INFO - Version Control Logger initialized
+2025-10-23 12:02:45,290 - INFO - ======================================================================
+2025-10-23 12:02:45,290 - INFO - ALL STORED VERSIONS
+2025-10-23 12:02:45,290 - INFO - ======================================================================
+2025-10-23 12:02:45,291 - INFO - 
+Version: version_1
+2025-10-23 12:02:45,291 - INFO -   Timestamp: 2025-10-23T12:00:54.145873
+2025-10-23 12:02:45,291 - INFO -   Git Hash: ab716501d10cf4d0f3c20a03db5589ca0b71006f
+2025-10-23 12:02:45,291 - INFO -   DVC Hash: 1b3a23cb43cb0bb189a07ec82d1d8f50
+2025-10-23 12:02:45,291 - INFO - 
+Version: version_2
+2025-10-23 12:02:45,291 - INFO -   Timestamp: 2025-10-23T12:02:17.889772
+2025-10-23 12:02:45,292 - INFO -   Git Hash: d19298f6e271dcced70f65db6ca7ed2abba57654
+2025-10-23 12:02:45,292 - INFO -   DVC Hash: 3a6c2fcf38181110b75cf558393ab933
+2025-10-23 12:02:45,292 - INFO - ======================================================================
+2025-10-23 12:02:45,292 - INFO - 
+Reverting to version_1...
+2025-10-23 12:02:45,292 - INFO - Checking out version: version_1
+2025-10-23 12:02:45,293 - INFO -   Git hash: ab716501d10cf4d0f3c20a03db5589ca0b71006f
+2025-10-23 12:02:45,293 - INFO - Running command: git checkout ab716501d10cf4d0f3c20a03db5589ca0b71006f
+2025-10-23 12:02:45,293 - INFO - Description: Checking out Git commit
+2025-10-23 12:02:45,506 - WARNING - Error/Warning: error: Your local changes to the following files would be overwritten by checkout:
+	dvc_git_operations.log
+	version_hashes.json
+Please commit your changes or stash them before you switch branches.
+Aborting
+2025-10-23 12:02:45,507 - INFO - Running command: dvc checkout
+2025-10-23 12:02:45,507 - INFO - Description: Checking out DVC files
+2025-10-23 12:02:50,069 - INFO - Successfully reverted to version 'version_1'
+2025-10-23 12:02:50,070 - INFO - ======================================================================
+2025-10-23 12:02:50,071 - INFO - Successfully reverted to version_1!
+2025-10-23 12:02:50,072 - INFO - ======================================================================
