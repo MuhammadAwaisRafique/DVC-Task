@@ -1,5 +1,13 @@
 # DVC Version Control - Class Activity
 
+## Setup
+
+**DVC Local Storage Configured:**
+- Data files are stored in: `../dvc-storage/`
+- Only metadata (.dvc files) goes to GitHub
+- Use `dvc push` to store data in local storage
+- Use `dvc pull` to retrieve data from local storage
+
 ## Quick Start
 
 ### 1. Store First Version

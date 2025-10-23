@@ -48,6 +48,8 @@ HOW IT WORKS:
 3. Each version has a Git hash and DVC hash
 4. We can revert to any version using the hashes
 5. All operations are logged in activity.log
+6. DVC local storage: ../dvc-storage/ (data files)
+7. GitHub: Only code + .dvc metadata files
 
 COMMANDS USED:
 --------------
