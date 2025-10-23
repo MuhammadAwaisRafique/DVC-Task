@@ -1,0 +1,19 @@
+2025-10-23 12:00:53,705 - INFO - ======================================================================
+2025-10-23 12:00:53,705 - INFO - STORING FIRST VERSION
+2025-10-23 12:00:53,706 - INFO - ======================================================================
+2025-10-23 12:00:53,707 - INFO - Version Control Logger initialized
+2025-10-23 12:00:53,707 - INFO - Storing version: version_1
+2025-10-23 12:00:53,707 - INFO - Running command: git rev-parse HEAD
+2025-10-23 12:00:53,707 - INFO - Description: Getting Git commit hash
+2025-10-23 12:00:53,904 - INFO - Output: ab716501d10cf4d0f3c20a03db5589ca0b71006f
+2025-10-23 12:00:53,904 - INFO - Git commit hash: ab716501d10cf4d0f3c20a03db5589ca0b71006f
+2025-10-23 12:00:54,144 - INFO - DVC hash (MD5): 1b3a23cb43cb0bb189a07ec82d1d8f50
+2025-10-23 12:00:54,151 - INFO - Saved hashes to version_hashes.json
+2025-10-23 12:00:54,154 - INFO - Version 'version_1' stored successfully
+2025-10-23 12:00:54,154 - INFO -   Git hash: ab716501d10cf4d0f3c20a03db5589ca0b71006f
+2025-10-23 12:00:54,155 - INFO -   DVC hash: 1b3a23cb43cb0bb189a07ec82d1d8f50
+2025-10-23 12:00:54,155 - INFO - ======================================================================
+2025-10-23 12:00:54,155 - INFO - First version stored successfully!
+2025-10-23 12:00:54,155 - INFO - Git Hash: ab716501d10cf4d0f3c20a03db5589ca0b71006f
+2025-10-23 12:00:54,155 - INFO - DVC Hash: 1b3a23cb43cb0bb189a07ec82d1d8f50
+2025-10-23 12:00:54,155 - INFO - ======================================================================
