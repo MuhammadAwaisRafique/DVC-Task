@@ -1,0 +1,65 @@
+========================================
+DVC & GIT VERSION CONTROL CLASS ACTIVITY
+FAST NUCES Islamabad - MLOps Course
+========================================
+
+TASK COMPLETED:
+---------------
+✓ Created CSV file with 3 lines
+✓ Initialized Git & DVC
+✓ Stored first hash (version_1)
+✓ Modified CSV file (added city column + 2 rows)
+✓ Stored second hash (version_2)
+✓ Reverted back to first hash
+✓ All operations logged
+
+VERSION 1 (First Hash):
+-----------------------
+Git Hash: ab716501d10cf4d0f3c20a03db5589ca0b71006f
+DVC Hash: 1b3a23cb43cb0bb189a07ec82d1d8f50
+Content: 3 rows (id, name, age)
+
+VERSION 2 (Second Hash):
+------------------------
+Git Hash: d19298f6e271dcced70f65db6ca7ed2abba57654
+DVC Hash: 3a6c2fcf38181110b75cf558393ab933
+Content: 5 rows (id, name, age, city)
+
+CURRENT STATE:
+--------------
+Status: Reverted to Version 1 ✓
+Data: 3 rows with columns (id, name, age)
+
+PROJECT FILES:
+--------------
+• data.csv          - The versioned CSV file
+• data.csv.dvc      - DVC metadata
+• dvc_workflow.py   - Main script
+• activity.log      - Activity log
+• versions.json     - Stored hashes
+• README.md         - Documentation
+• requirements.txt  - Dependencies
+• SUMMARY.txt       - This file
+
+HOW IT WORKS:
+-------------
+1. DVC tracks the data file (data.csv)
+2. Git tracks the DVC metadata (.dvc file)
+3. Each version has a Git hash and DVC hash
+4. We can revert to any version using the hashes
+5. All operations are logged in activity.log
+
+COMMANDS USED:
+--------------
+git init
+dvc init
+dvc add data.csv
+git add .
+git commit -m "message"
+git checkout <hash>
+dvc checkout
+
+========================================
+Date: October 23, 2025
+========================================
+
